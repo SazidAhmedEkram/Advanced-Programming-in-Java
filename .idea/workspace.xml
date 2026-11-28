@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="644b4601-196e-4e06-a262-a1034a83a183" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/BatchLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/Borrowable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/Catalog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/CatalogMonitor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/DVD.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/DigitalLibraryApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/ItemStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/Magazine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 2/src/MediaItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/BatchLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/Borrowable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/Catalog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/CatalogMonitor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/DVD.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/DigitalLibraryApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/ItemStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/LibraryAnalytics.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/LibraryStorage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/Loan.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/LoanComparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/LoanFileReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/LoanManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/Magazine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/MediaItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/MediaItemComparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/borrowings.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Lab Test 3/src/borrowings.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabTest.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/LabTest.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/AverageMarksThread.java" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/src/AverageMarksThread.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Department.java" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/src/Department.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DepartmentGradeCountThread.java" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/src/DepartmentGradeCountThread.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/src/Student.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/TotalMarksThread.java" beforeDir="false" afterPath="$PROJECT_DIR$/Lab Test 1/src/TotalMarksThread.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MWeX93sojSslnBK1xIOrd2MB4J" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.DigitalLibraryApp.executor": "Run",
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/sazid/Documents/Academic/10th Semester/Advanced Java/Advanced-Programming-in-Java",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/Users/sazid/Documents/Academic/10th Semester/Advanced Java/Advanced-Programming-in-Java/Lab Test 3/src/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/Lab Test 1" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="644b4601-196e-4e06-a262-a1034a83a183" name="Changes" comment="" />
+      <created>1795470788072</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795470788072</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

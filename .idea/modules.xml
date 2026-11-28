@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/LabTest.iml" filepath="$PROJECT_DIR$/LabTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab Test 2/Lab Test 2.iml" filepath="$PROJECT_DIR$/Lab Test 2/Lab Test 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab Test 3/Lab Test 3.iml" filepath="$PROJECT_DIR$/Lab Test 3/Lab Test 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lab Test 1/LabTest.iml" filepath="$PROJECT_DIR$/Lab Test 1/LabTest.iml" />
     </modules>
   </component>
 </project>
